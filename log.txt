@@ -1,0 +1,306 @@
+Wrote teutonic_dashboard_report.html (24,577 bytes, html)
+
+Teutonic SN3 — dashboard analysis
+==================================================
+updated_at: 2026-05-15T18:48:24.009356+00:00
+Current king: ClarenceDan/Teutonic-LXXX-5HBfvtZo-A5529
+  hotkey: 5ChSYjBUVJnX1xkgnaAEi98d4ycAPK26YYN1ThuMhyLLBRbx
+  reign_number: 165
+Pipeline stats: queued=608, accepted=164, rejected=227, failed=123
+
+Challengers (newest first); duration: top 5 = now − timestamp, else = timestamp 5 rows above − this row:
+uid  | repo                           | coldkey | verdict    | when                 | duration  
+32   | ClarenceDan/5HBfvtZo-A5529     | 5HBfvtZ | challenger | 2026-05-15T13:34:13. | 0d 05h 14m
+141  | ClarenceDan/5HBfvtZo-A5528     | 5HBfvtZ | challenger | 2026-05-15T11:02:50. | 0d 07h 45m
+187  | scoutminer/5HBDijFD-auto26     | 5HBDijF | challenger | 2026-05-15T06:58:44. | 0d 11h 49m
+149  | ClarenceDan/5HBfvtZo-A5521     | 5HBfvtZ | challenger | 2026-05-15T06:12:41. | 0d 12h 35m
+100  | bluecolor/5Ek5KoE5-v10-18x-176 | 5Ek5KoE | challenger | 2026-05-15T04:16:28. | 0d 14h 31m
+173  | KabbAlahkhan/5E56H7hm-kabb-27  | 5E56H7h | challenger | 2026-05-15T01:22:11. | 0d 12h 12m
+3    | silvanus0930/5Ev4MnNC-31       | 5Ev4MnN | challenger | 2026-05-14T23:11:28. | 0d 11h 51m
+109  | coffiee/5CDD5HDJ-2e588353      | 5CDD5HD | challenger | 2026-05-14T21:05:07. | 0d 09h 53m
+24   | scoutminer/5HBDijFD-auto12     | 5HBDijF | challenger | 2026-05-14T19:12:02. | 0d 11h 00m
+251  | kuya83/5ENj1hmr-gg23           | 5ENj1hm | challenger | 2026-05-14T17:12:35. | 0d 11h 03m
+162  | ClarenceDan/5HBfvtZo-A5525     | 5HBfvtZ | challenger | 2026-05-14T15:27:10. | 0d 09h 55m
+175  | bluecolor/5Ek5KoE5-v8-50x-1858 | 5Ek5KoE | challenger | 2026-05-14T13:19:33. | 0d 09h 51m
+116  | bluecolor/5Ek5KoE5-v8-34x-7743 | 5Ek5KoE | challenger | 2026-05-14T11:16:15. | 0d 09h 48m
+134  | bluecolor/5Ek5KoE5-v8-21x-1950 | 5Ek5KoE | challenger | 2026-05-14T09:35:14. | 0d 09h 36m
+165  | bluecolor/5Ek5KoE5-v8-98x-7004 | 5Ek5KoE | challenger | 2026-05-14T06:35:38. | 0d 10h 36m
+205  | bluecolor/5Ek5KoE5-v8-75x-14   | 5Ek5KoE | challenger | 2026-05-14T03:35:15. | 0d 11h 51m
+112  | scoutminer/5HBDijFD-auto08     | 5HBDijF | challenger | 2026-05-14T01:49:50. | 0d 11h 29m
+122  | bluecolor/5Ek5KoE5-v8-48x-559  | 5Ek5KoE | challenger | 2026-05-14T00:15:23. | 0d 11h 00m
+185  | tech-dev-ai/5GCDP2Ru-step19    | 5GCDP2R | challenger | 2026-05-13T22:49:47. | 0d 10h 45m
+50   | bluecolor/5Ek5KoE5-v8-30x-996  | 5Ek5KoE | challenger | 2026-05-13T21:42:54. | 0d 08h 52m
+29   | bluecolor/5Ek5KoE5-v8-24x-1747 | 5Ek5KoE | challenger | 2026-05-13T20:55:23. | 0d 06h 39m
+226  | bluecolor/5Ek5KoE5-v8-18x-267  | 5Ek5KoE | challenger | 2026-05-13T20:14:03. | 0d 05h 35m
+42   | kuya83/5ENj1hmr-ff20           | 5ENj1hm | challenger | 2026-05-13T20:00:54. | 0d 04h 14m
+38   | kuya83/5ENj1hmr-ff19           | 5ENj1hm | challenger | 2026-05-13T19:45:29. | 0d 03h 04m
+76   | coffiee/5CDD5HDJ-5fb45d94      | 5CDD5HD | challenger | 2026-05-13T18:04:13. | 0d 03h 38m
+70   | tech-dev-ai/5GCDP2Ru-step18    | 5GCDP2R | challenger | 2026-05-13T17:08:51. | 0d 03h 46m
+110  | coffiee/5CDD5HDJ-ec9eae8f      | 5CDD5HD | challenger | 2026-05-13T16:13:55. | 0d 04h 00m
+107  | jenny08311/5FUV4M16-v5.26      | 5FUV4M1 | challenger | 2026-05-13T15:45:05. | 0d 04h 15m
+131  | jenny08311/5FUV4M16-v5.25      | 5FUV4M1 | challenger | 2026-05-13T15:31:01. | 0d 04h 14m
+215  | jenny08311/5FUV4M16-v5.24      | 5FUV4M1 | challenger | 2026-05-13T15:13:01. | 0d 02h 51m
+163  | coffiee/5CDD5HDJ-f49001f5      | 5CDD5HD | challenger | 2026-05-13T14:39:12. | 0d 02h 29m
+113  | bluecolor/5Ek5KoE5-v8-43x-358  | 5Ek5KoE | challenger | 2026-05-13T13:18:57. | 0d 02h 54m
+209  | bluecolor/5Ek5KoE5-v8-24x-1196 | 5Ek5KoE | challenger | 2026-05-13T13:05:39. | 0d 02h 39m
+58   | kuya83/5ENj1hmr-ff13           | 5ENj1hm | challenger | 2026-05-13T12:18:38. | 0d 03h 12m
+108  | jenny08311/5FUV4M16-v5.5.23    | 5FUV4M1 | challenger | 2026-05-13T01:27:27. | 0d 13h 45m
+—    | bluecolor/5Ek5KoE5-v8-20x-401  | 5Ek5KoE | challenger | 2026-05-13T00:54:50. | 0d 13h 44m
+49   | jenny08311/5FUV4M16-v5.22      | 5FUV4M1 | challenger | 2026-05-12T21:17:35. | 0d 16h 01m
+219  | jenny08311/5FUV4M16-v5.21      | 5FUV4M1 | challenger | 2026-05-12T20:56:27. | 0d 16h 09m
+202  | jenny08311/5FUV4M16-v5.20      | 5FUV4M1 | challenger | 2026-05-12T19:45:21. | 0d 16h 33m
+180  | coffiee/5CDD5HDJ-ccc5e601      | 5CDD5HD | challenger | 2026-05-12T19:19:44. | 0d 06h 07m
+192  | jenny08311/5FUV4M16-v5.17      | 5FUV4M1 | challenger | 2026-05-12T17:23:45. | 0d 07h 31m
+106  | kuya83/5ENj1hmr-ff9            | 5ENj1hm | challenger | 2026-05-12T17:01:04. | 0d 04h 16m
+11   | jenny08311/5FUV4M16-v5.16      | 5FUV4M1 | challenger | 2026-05-12T15:55:30. | 0d 05h 00m
+101  | scoutminer/5HBDijFD-auto06     | 5HBDijF | challenger | 2026-05-12T15:18:53. | 0d 04h 26m
+111  | tech-dev-ai/5GCDP2Ru-step16    | 5GCDP2R | challenger | 2026-05-12T14:17:24. | 0d 05h 02m
+31   | scoutminer/5HBDijFD-auto05     | 5HBDijF | challenger | 2026-05-12T11:34:25. | 0d 05h 49m
+—    | bluecolor/5Ek5KoE5-v5-8x-219   | 5Ek5KoE | challenger | 2026-05-12T10:54:48. | 0d 06h 06m
+—    | bluecolor/5Ek5KoE5-v5-5x-938   | 5Ek5KoE | challenger | 2026-05-12T08:36:19. | 0d 07h 19m
+—    | bluecolor/5Ek5KoE5-v5-3x-330   | 5Ek5KoE | challenger | 2026-05-12T07:05:56. | 0d 08h 12m
+37   | scoutminer/5HBDijFD-auto04     | 5HBDijF | challenger | 2026-05-12T05:58:31. | 0d 08h 18m
+138  | ClarenceDan/5HBfvtZo-A5515     | 5HBfvtZ | challenger | 2026-05-12T03:50:50. | 0d 07h 43m
+—    | ClarenceDan/5HBfvtZo-A5514     | 5HBfvtZ | challenger | 2026-05-12T03:06:01. | 0d 07h 48m
+247  | kuya83/5ENj1hmr-ff4            | 5ENj1hm | challenger | 2026-05-12T00:54:29. | 0d 07h 41m
+30   | tech-dev-ai/5GCDP2Ru-step14    | 5GCDP2R | challenger | 2026-05-11T23:05:37. | 0d 08h 00m
+36   | silvanus97930/5Ev4MnNC-14      | 5Ev4MnN | challenger | 2026-05-11T22:23:58. | 0d 07h 34m
+—    | coffiee/5CDD5HDJ-cf8e47e3      | 5CDD5HD | challenger | 2026-05-11T22:10:38. | 0d 05h 40m
+189  | coffiee/5CDD5HDJ-bc14faf3      | 5CDD5HD | challenger | 2026-05-11T21:57:32. | 0d 05h 08m
+80   | scoutminer/5HBDijFD-auto03     | 5HBDijF | challenger | 2026-05-11T18:06:44. | 0d 06h 47m
+—    | ClarenceDan/5HBfvtZo-A5512     | 5HBfvtZ | challenger | 2026-05-11T15:55:25. | 0d 07h 10m
+—    | scoutminer/5DDCmgAV-auto31     | 5DDCmgA | challenger | 2026-05-11T12:34:34. | 0d 09h 49m
+—    | KabbAlahkhan/5E56H7hm-kabb-22- | 5E56H7h | challenger | 2026-05-11T07:38:17. | 0d 14h 32m
+—    | scoutminer/5DDCmgAV-auto30     | 5DDCmgA | challenger | 2026-05-11T04:43:00. | 0d 17h 14m
+—    | silvanus97930/5Ev4MnNC-12      | 5Ev4MnN | challenger | 2026-05-11T03:58:36. | 0d 14h 08m
+—    | scoutminer/5DDCmgAV-auto29     | 5DDCmgA | challenger | 2026-05-11T01:25:53. | 0d 14h 29m
+—    | KabbAlahkhan/5E56H7hm-kabb-19  | 5E56H7h | challenger | 2026-05-10T23:13:02. | 0d 13h 21m
+—    | KabbAlahkhan/5E56H7hm-kabb-18  | 5E56H7h | challenger | 2026-05-10T19:38:58. | 0d 11h 59m
+—    | KabbAlahkhan/5E56H7hm-kabb-17  | 5E56H7h | challenger | 2026-05-10T16:15:25. | 0d 12h 27m
+—    | scoutminer/5DDCmgAV-auto23     | 5DDCmgA | challenger | 2026-05-10T12:41:38. | 0d 15h 16m
+—    | KabbAlahkhan/5E56H7hm-kabb-14  | 5E56H7h | challenger | 2026-05-10T10:38:29. | 0d 14h 47m
+—    | bluecolor/5Ek5KoE5-v2-1050x-14 | 5Ek5KoE | challenger | 2026-05-10T09:08:38. | 0d 14h 04m
+—    | KabbAlahkhan/5E56H7hm-kabb-13  | 5E56H7h | challenger | 2026-05-10T06:38:15. | 0d 13h 00m
+—    | bluecolor/5Ek5KoE5-v2-870x-955 | 5Ek5KoE | challenger | 2026-05-10T05:07:13. | 0d 11h 08m
+—    | bluecolor/5Ek5KoE5-v2-810x-102 | 5Ek5KoE | challenger | 2026-05-10T03:44:54. | 0d 08h 56m
+—    | bluecolor/5Ek5KoE5-v2-750x-202 | 5Ek5KoE | challenger | 2026-05-10T02:21:51. | 0d 08h 16m
+—    | bluecolor/5Ek5KoE5-v2-690x-143 | 5Ek5KoE | challenger | 2026-05-10T00:58:48. | 0d 08h 09m
+—    | scoutminer/5DDCmgAV-5026       | 5DDCmgA | challenger | 2026-05-09T23:36:40. | 0d 07h 01m
+—    | scoutminer/5DDCmgAV-5025       | 5DDCmgA | challenger | 2026-05-09T22:03:37. | 0d 07h 03m
+—    | bluecolor/5Ek5KoE5-v2-510x-165 | 5Ek5KoE | challenger | 2026-05-09T20:59:46. | 0d 06h 45m
+—    | bluecolor/5Ek5KoE5-v2-450x-970 | 5Ek5KoE | challenger | 2026-05-09T19:42:57. | 0d 06h 38m
+—    | tech-dev-ai/5GCDP2Ru-step7     | 5GCDP2R | challenger | 2026-05-09T19:32:15. | 0d 05h 26m
+—    | bluecolor/5Ek5KoE5-v2-420x-148 | 5Ek5KoE | challenger | 2026-05-09T19:13:05. | 0d 04h 23m
+—    | bluecolor/5Ek5KoE5-v2-390x-149 | 5Ek5KoE | challenger | 2026-05-09T19:02:59. | 0d 03h 00m
+—    | yoshi53/5DRTZ8Br-ae2           | 5DRTZ8B | challenger | 2026-05-09T18:44:21. | 0d 02h 15m
+—    | bluecolor/5Ek5KoE5-v2-360x-239 | 5Ek5KoE | challenger | 2026-05-09T18:25:44. | 0d 01h 17m
+—    | scoutminer/5DDCmgAV-5015       | 5DDCmgA | challenger | 2026-05-09T16:50:44. | 0d 02h 41m
+—    | bluecolor/5Ek5KoE5-v2-300x-143 | 5Ek5KoE | challenger | 2026-05-09T16:39:57. | 0d 02h 33m
+—    | bluecolor/5Ek5KoE5-v2-270x-876 | 5Ek5KoE | challenger | 2026-05-09T16:28:39. | 0d 02h 34m
+—    | scoutminer/5DDCmgAV-5013       | 5DDCmgA | challenger | 2026-05-09T15:41:50. | 0d 03h 02m
+—    | tech-dev-ai/5GCDP2Ru-real6     | 5GCDP2R | challenger | 2026-05-09T15:22:34. | 0d 03h 03m
+—    | bluecolor/5Ek5KoE5-v2-240x-364 | 5Ek5KoE | challenger | 2026-05-09T15:03:42. | 0d 01h 47m
+—    | hanswalt/5DaAv7Uj-v0534        | 5DaAv7U | challenger | 2026-05-09T14:35:11. | 0d 02h 04m
+—    | bluecolor/5Ek5KoE5-v2-210x-164 | 5Ek5KoE | challenger | 2026-05-09T14:20:27. | 0d 02h 08m
+—    | yoshi53/5DRTZ8Br-ab6           | 5DRTZ8B | challenger | 2026-05-09T14:01:26. | 0d 01h 40m
+—    | bluecolor/5Ek5KoE5-v2-180x-765 | 5Ek5KoE | challenger | 2026-05-09T13:42:30. | 0d 01h 40m
+—    | scoutminer/5DDCmgAV-5010       | 5DDCmgA | challenger | 2026-05-09T13:05:29. | 0d 01h 58m
+—    | bluecolor/5Ek5KoE5-v2-150x-171 | 5Ek5KoE | challenger | 2026-05-09T12:54:21. | 0d 01h 40m
+—    | tech-dev-ai/5GCDP2Ru-zz2       | 5GCDP2R | challenger | 2026-05-09T12:35:02. | 0d 01h 45m
+—    | bluecolor/5Ek5KoE5-v2-120x-162 | 5Ek5KoE | challenger | 2026-05-09T12:12:18. | 0d 01h 49m
+—    | yoshi53/5DRTZ8Br-ab1           | 5DRTZ8B | challenger | 2026-05-09T11:53:18. | 0d 01h 49m
+—    | bluecolor/5Ek5KoE5-v2-90x-897  | 5Ek5KoE | challenger | 2026-05-09T11:33:11. | 0d 01h 32m
+—    | bluecolor/5Ek5KoE5-v1-60x-545  | 5Ek5KoE | challenger | 2026-05-09T11:04:25. | 0d 01h 49m
+—    | ClarenceDan/5HBfvtZo-A5503     | 5HBfvtZ | challenger | 2026-05-09T10:25:59. | 0d 02h 09m
+—    | ClarenceDan/5HBfvtZo-A5502     | 5HBfvtZ | challenger | 2026-05-09T08:58:09. | 0d 03h 14m
+—    | yoshi53/5DRTZ8Br-bbb5          | 5DRTZ8B | challenger | 2026-05-09T07:58:22. | 0d 03h 54m
+—    | tech-dev-ai/5GCDP2Ru-zz1       | 5GCDP2R | challenger | 2026-05-09T07:09:08. | 0d 04h 24m
+—    | jenny08311/5E9Vngtw-v5.10      | 5E9Vngt | challenger | 2026-05-09T06:48:05. | 0d 04h 16m
+—    | jenny08311/5E9Vngtw-v5.9       | 5E9Vngt | challenger | 2026-05-09T06:37:26. | 0d 03h 48m
+—    | yoshi53/5DRTZ8Br-bbb4          | 5DRTZ8B | challenger | 2026-05-09T04:49:48. | 0d 04h 08m
+—    | yoshi53/5DRTZ8Br-bbb2          | 5DRTZ8B | challenger | 2026-05-09T04:13:09. | 0d 03h 45m
+—    | jenny08311/5E9Vngtw-v5.7       | 5E9Vngt | challenger | 2026-05-09T03:45:29. | 0d 03h 23m
+—    | tech-dev-ai/5GCDP2Ru-z5        | 5GCDP2R | challenger | 2026-05-09T03:12:13. | 0d 03h 35m
+—    | jenny08311/5E9Vngtw-v5.6       | 5E9Vngt | challenger | 2026-05-09T03:01:39. | 0d 03h 35m
+—    | jenny08311/5E9Vngtw-v5.5       | 5E9Vngt | challenger | 2026-05-09T02:34:11. | 0d 02h 15m
+—    | tech-dev-ai/5GCDP2Ru-z2        | 5GCDP2R | challenger | 2026-05-09T02:19:06. | 0d 01h 54m
+—    | bluecolor/5Ek5KoE5-v1-360x-697 | 5Ek5KoE | challenger | 2026-05-09T01:57:38. | 0d 01h 47m
+—    | bluecolor/5Ek5KoE5-v1-330x-401 | 5Ek5KoE | challenger | 2026-05-09T01:47:11. | 0d 01h 25m
+—    | bluecolor/5Ek5KoE5-v1-300x-348 | 5Ek5KoE | challenger | 2026-05-09T01:25:32. | 0d 01h 36m
+—    | yoshi53/5DRTZ8Br-ccc5          | 5DRTZ8B | challenger | 2026-05-08T22:35:47. | 0d 03h 58m
+—    | tech-dev-ai/5GCDP2Ru-xxx4      | 5GCDP2R | challenger | 2026-05-08T22:10:56. | 0d 04h 08m
+—    | scoutminer/5DDCmgAV-5007       | 5DDCmgA | challenger | 2026-05-08T21:42:56. | 0d 04h 14m
+—    | bluecolor/5Ek5KoE5-v1-150x-107 | 5Ek5KoE | challenger | 2026-05-08T21:31:11. | 0d 04h 16m
+—    | bluecolor/5Ek5KoE5-v1-120x-124 | 5Ek5KoE | challenger | 2026-05-08T21:20:19. | 0d 04h 05m
+—    | tech-dev-ai/5GCDP2Ru-x3        | 5GCDP2R | challenger | 2026-05-08T21:00:49. | 0d 01h 34m
+—    | scoutminer/5DDCmgAV-5006       | 5DDCmgA | challenger | 2026-05-08T20:23:45. | 0d 01h 47m
+—    | yoshi53/5DRTZ8Br-cc3           | 5DRTZ8B | challenger | 2026-05-08T20:12:53. | 0d 01h 30m
+—    | bluecolor/5Ek5KoE5-v1-90x-628  | 5Ek5KoE | challenger | 2026-05-08T20:02:19. | 0d 01h 28m
+—    | scoutminer/5DDCmgAV-5005       | 5DDCmgA | challenger | 2026-05-08T19:42:57. | 0d 01h 37m
+—    | yoshi53/5DRTZ8Br-cc4           | 5DRTZ8B | challenger | 2026-05-08T19:22:52. | 0d 01h 37m
+—    | bluecolor/5Ek5KoE5-v1-60x-604  | 5Ek5KoE | challenger | 2026-05-08T19:11:54. | 0d 01h 11m
+—    | yoshi53/5DRTZ8Br-cc5           | 5DRTZ8B | challenger | 2026-05-08T18:37:36. | 0d 01h 35m
+—    | seeeder456/5Ev4MnNC-vvvv2      | 5Ev4MnN | challenger | 2026-05-08T18:18:04. | 0d 01h 44m
+—    | seed429/5Gnciuez-0a56939a      | 5Gnciue | challenger | 2026-05-08T17:54:51. | 0d 01h 48m
+—    | seed429/5Gnciuez-0b603cb5      | 5Gnciue | challenger | 2026-05-08T17:23:40. | 0d 01h 59m
+—    | seeeder456/5Ev4MnNC-vvvv1      | 5Ev4MnN | challenger | 2026-05-08T17:09:22. | 0d 02h 02m
+—    | scoutminer/5DDCmgAV-5004       | 5DDCmgA | challenger | 2026-05-08T16:19:13. | 0d 02h 18m
+—    | tech-dev-ai/5GCDP2Ru-vvv4      | 5GCDP2R | challenger | 2026-05-08T16:08:19. | 0d 02h 09m
+—    | scoutminer/5DDCmgAV-5003       | 5DDCmgA | challenger | 2026-05-08T15:20:02. | 0d 02h 34m
+—    | yoshi53/5DRTZ8Br-vvv2          | 5DRTZ8B | challenger | 2026-05-08T14:49:58. | 0d 02h 33m
+—    | scoutminer/5DDCmgAV-5001       | 5DDCmgA | challenger | 2026-05-08T14:14:28. | 0d 02h 54m
+—    | silvanus97930/5Ev4MnNC-vv-09   | 5Ev4MnN | challenger | 2026-05-08T14:02:54. | 0d 02h 16m
+—    | yoshi53/5DRTZ8Br-vvv1          | 5DRTZ8B | challenger | 2026-05-08T13:49:38. | 0d 02h 18m
+—    | bluecolor/5Ek5KoE5-v1-330x-913 | 5Ek5KoE | challenger | 2026-05-08T13:15:25. | 0d 02h 04m
+—    | yoshi53/5DRTZ8Br-vv6           | 5DRTZ8B | challenger | 2026-05-08T13:01:10. | 0d 01h 48m
+—    | bluecolor/5Ek5KoE5-v1-300x-444 | 5Ek5KoE | challenger | 2026-05-08T12:29:10. | 0d 01h 45m
+—    | butterfly-777/5F7AEyu5-RL4     | 5F7AEyu | challenger | 2026-05-08T12:08:28. | 0d 01h 54m
+—    | yoshi53/5DRTZ8Br-vv5           | 5DRTZ8B | challenger | 2026-05-08T11:53:55. | 0d 01h 55m
+—    | bluecolor/5Ek5KoE5-v1-270x-457 | 5Ek5KoE | challenger | 2026-05-08T11:26:06. | 0d 01h 49m
+—    | bluecolor/5Ek5KoE5-v1-240x-116 | 5Ek5KoE | challenger | 2026-05-08T10:42:00. | 0d 02h 19m
+—    | yoshi53/5DRTZ8Br-vv4           | 5DRTZ8B | challenger | 2026-05-08T10:31:12. | 0d 01h 57m
+—    | bluecolor/5Ek5KoE5-v1-180x-147 | 5Ek5KoE | challenger | 2026-05-08T09:22:28. | 0d 02h 45m
+—    | bluecolor/5Ek5KoE5-v1-150x-73  | 5Ek5KoE | challenger | 2026-05-08T08:55:08. | 0d 02h 58m
+—    | bluecolor/5Ek5KoE5-v1-120x-183 | 5Ek5KoE | challenger | 2026-05-08T08:35:54. | 0d 02h 50m
+—    | bluecolor/5Ek5KoE5-v1-90x-391  | 5Ek5KoE | challenger | 2026-05-08T08:13:49. | 0d 02h 28m
+—    | Granadoslupita/5HgMbEEf-gran-0 | 5HgMbEE | challenger | 2026-05-08T07:50:03. | 0d 02h 41m
+—    | slowsnake/5ERrUmKW-v3          | 5ERrUmK | challenger | 2026-05-08T06:48:17. | 0d 02h 34m
+—    | Boganiven/5G947jwu-bogan-03    | 5G947jw | challenger | 2026-05-08T04:39:53. | 0d 04h 15m
+—    | bluecolor/5Ek5KoE5-v1-60x-1084 | 5Ek5KoE | challenger | 2026-05-08T03:34:53. | 0d 05h 01m
+—    | Boganiven/5G947jwu-bogan-01    | 5G947jw | challenger | 2026-05-08T02:56:05. | 0d 05h 17m
+—    | tech-dev-ai/5GCDP2Ru-v1        | 5GCDP2R | challenger | 2026-05-08T01:47:15. | 0d 06h 02m
+—    | slowsnake/5ERrUmKW-v2          | 5ERrUmK | challenger | 2026-05-08T01:32:27. | 0d 05h 15m
+—    | jenny08311/5E9Vngtw-v5.0       | 5E9Vngt | challenger | 2026-05-07T23:42:22. | 0d 04h 57m
+—    | tech-dev-ai/5GCDP2Ru-v3        | 5GCDP2R | challenger | 2026-05-07T23:23:08. | 0d 04h 11m
+—    | tech-dev-ai/5GCDP2Ru-v1        | 5GCDP2R | challenger | 2026-05-07T22:18:24. | 0d 04h 37m
+—    | divinequest/5GWYvS9P-genesis-r | 5GWYvS9 | challenger | 2026-05-07T21:07:15. | 0d 04h 40m
+—    | iris-999/5GCPdbk3-v1-200steps  | 5GCPdbk | challenger | 2026-05-07T19:47:28. | 0d 05h 44m
+Coldkey 5HBfvtZ (ClarenceDan    ): 2d 15h 36m 14s
+Coldkey 5HBDijF (scoutminer     ): 2d 11h 42m 26s
+Coldkey 5Ek5KoE (bluecolor      ): 11d 05h 34m 34s
+Coldkey 5E56H7h (KabbAlahkhan   ): 3d 20h 20m 56s
+Coldkey 5Ev4MnN (silvanus0930   ): 1d 15h 37m 10s
+Coldkey 5CDD5HD (coffiee        ): 1d 12h 58m 31s
+Coldkey 5ENj1hm (kuya83         ): 1d 09h 33m 23s
+Coldkey 5GCDP2R (tech-dev-ai    ): 2d 22h 28m 52s
+Coldkey 5FUV4M1 (jenny08311     ): 3d 14h 22m 54s
+Coldkey 5DDCmgA (scoutminer     ): 3d 22h 05m 11s
+Coldkey 5DRTZ8B (yoshi53        ): 1d 12h 50m 03s
+Coldkey 5DaAv7U (hanswalt       ): 0d 02h 04m 45s
+Coldkey 5E9Vngt (jenny08311     ): 0d 22h 17m 26s
+Coldkey 5Gnciue (seed429        ): 0d 03h 47m 17s
+Coldkey 5F7AEyu (butterfly-777  ): 0d 01h 54m 25s
+Coldkey 5HgMbEE (Granadoslupita ): 0d 02h 41m 08s
+Coldkey 5ERrUmK (slowsnake      ): 0d 07h 50m 01s
+Coldkey 5G947jw (Boganiven      ): 0d 09h 32m 58s
+Coldkey 5GWYvS9 (divinequest    ): 0d 04h 40m 00s
+Coldkey 5GCPdbk (iris-999       ): 0d 05h 44m 58s
+
+History: 578 evals, acceptance 28.5% (165 accepted)
+Verdicts: challenger=165, error=186, king=227
+Top miners by wins (accepted):
+  4/8 (50.0%) — 5EJLeaQrup11AEAmGZqq4fPJu1sAFJytzKdwrUewqDXSW7M9
+  4/12 (33.3%) — 5GmwvTRAtJ2FPH8r5fLm6iTZbB26Y69scUnyKzh8NX4BRPnj
+  3/3 (100.0%) — 5FvpWdEHHv1CB7dmqnsmD4bTjM385SdmMaDo8mDkGBLVPyxi
+  3/7 (42.9%) — 5HjhAaory8M7j3W21eHx6yRT8DHQyhkL82oZXFhRoFpKUoVu
+  3/11 (27.3%) — 5EgvQwpCRmP7RCSf6xkawX76qiaBrDVyn3Zr9hW4RH3puoC5
+  2/5 (40.0%) — 5C7uKXNUhbqUpzp9EfqVEVgDeHLUjpVudhSddJQjWTuynNnq
+  2/5 (40.0%) — 5FjueYvWfcACczuiCTXJ1Z9vb5hbJXQNy4rm3MUF5Vp6HSdX
+  2/9 (22.2%) — 5FnARGZjR86AXKDMvmDmybo2sk3ugJZF9TbPYEaUCM1t1GDC
+  2/9 (22.2%) — 5FGzPnZLNQW5yMdWToHJyuYDszQcApPZSid5gPkTFouPCqeQ
+  2/10 (20.0%) — 5EgpnZ5B9g4G9Yi9f7GJjfX8mNyj3cALyW7bo5zhPGDnyAVC
+  1/1 (100.0%) — 5ChSYjBUVJnX1xkgnaAEi98d4ycAPK26YYN1ThuMhyLLBRbx
+  1/1 (100.0%) — 5FNqiVGNV6EfGQA3SsGyXPFXS1SEBy18gEVBMQH7667fm39t
+  1/1 (100.0%) — 5H3BMVbiu8RS5kQWe9kCfyQyKpe3QA7X1xPKoPDxun62pvqR
+  1/1 (100.0%) — 5HE8CCBWkhHPGVcMezLVgxiwBohXDePv5zUFLSFHprpYGwea
+  1/1 (100.0%) — 5EHNb5cZ54wGxzSMkLwtEZVGCYZorpN1hs4SFo92WUdPxtoH
+Market: TAO $288.8825417580434 · α 8.528794760488585 USD · α/block gross 1.0
+
+Coldkey leaderboard (history): winning_total = 5 × success_count
+  5Ek5KoE56Y5vj4gDMLARUS6UmKhPZBJBS7z2aBkQWZtr57gG | HF:bluecolor | 38.1% | success 51 | submit 134 | winning_total 255
+  5GCDP2RuZ4EMkUWc3edjun5aqXsRMkR7bRTZcpodK3MKc3x8 | HF:tech-dev-ai | 27.6% | success 16 | submit 58 | winning_total 80
+  5DDCmgAVk4TPniemf1kMPZYpAiBHn4u8qWZtMFByJZcW8MTH | HF:scoutminer | 51.7% | success 15 | submit 29 | winning_total 75
+  5DRTZ8BrKv2EEPdR9oCVeM1PG8S3YcH3JVQ4yr8vXFqmPJs7 | HF:yoshi53 | 28.3% | success 15 | submit 53 | winning_total 75
+  5FUV4M16JQVvCDQJEoMUrxtxXUbACCJ7qqovHWeg8S8371ok | HF:jenny08311 | 75.0% | success 9 | submit 12 | winning_total 45
+  5HBfvtZoZXr3FUQ8CehYDD7PP85ncDZi1pxVsaJtRydQXKBd | HF:ClarenceDan | 40.9% | success 9 | submit 22 | winning_total 45
+  5E56H7hmh9y48bNkYG2obqX6Z2GK3t8dRi4RdHPUV6oGHuFU | HF:KabbAlahkhan | 41.2% | success 7 | submit 17 | winning_total 35
+  5CDD5HDJrvdLqnLPjjXzht7n3HR4Gt9s9a7sWVD3Kk8uT3VJ | HF:coffiee | 25.9% | success 7 | submit 27 | winning_total 35
+  5HBDijFDvkMEebhGssh1P3JR4UvPpCmFYhxqRBrydmdr32Tc | HF:scoutminer | 25.0% | success 7 | submit 28 | winning_total 35
+  5E9VngtwXc9DQbtdUnGEeyWtWxjeaF5N1mxZQqL5pJLcnMxz | HF:jenny08311 | 31.6% | success 6 | submit 19 | winning_total 30
+  5ENj1hmrEbNDmaLkRkXaq3kyWC3MWXMnonXfLJhtgDFgvu1L | HF:kuya83 | 28.6% | success 6 | submit 21 | winning_total 30
+  5Ev4MnNCg1CmVcJEQZkE5HYGFUUYtFU8pGDCbzZDjvVF794L | HF:silvanus97930 | 25.0% | success 6 | submit 24 | winning_total 30
+  5ERrUmKWwofPJCPZkYRcEe9sTJGGRNBtLP2S3ConzgcwCKzp | HF:slowsnake | 33.3% | success 2 | submit 6 | winning_total 10
+  5GnciuezsyHS4rT3uECyX3FDRX6QsHRFoNvbG9knfVzxXV7r | HF:seed429 | 28.6% | success 2 | submit 7 | winning_total 10
+  5G947jwuAFdafDjVYA3ykki3SPZdyvSEbRQhZ79BwCPKUc3G | HF:Boganiven | 25.0% | success 2 | submit 8 | winning_total 10
+  5F7AEyu5nq2XdmeUZgUEf92mYweYBcciZnXrEfeA8R7NZgQE | HF:butterfly-777 | 10.0% | success 1 | submit 10 | winning_total 5
+  5HgMbEEfAybjMFLn1d1qu4Z9eCGXftQAfxNPxMavxVxc6Lzz | HF:Granadoslupita | 8.3% | success 1 | submit 12 | winning_total 5
+  5GCPdbk3a4T6K1A9UBmDoEu18n9hoUie7E5penBJnpr9AcRK | HF:iris-999 | 8.3% | success 1 | submit 12 | winning_total 5
+  5GWYvS9Pmh2kr84ZdGRx7sN32xKaULEetMBPHuk4fyUV4LVq | HF:divinequest | 7.7% | success 1 | submit 13 | winning_total 5
+  5DaAv7Uja9b6LVhPLCfyKLuXL7GKLjZAgEmqLDLzu3EicZeE | HF:hanswalt | 5.6% | success 1 | submit 18 | winning_total 5
+  5GjxZfJY2dd2aTNx4GJSKzdPfVVmGz9VNex4J3hsFQXtitJe | HF:SusanHill | 0.0% | success 0 | submit 13 | winning_total 0
+  5GBhW8e4acgPvWtKrtPZkTiRmu7bMnvzkC9nmgH6uBEtW4Zo | HF:cveavy | 0.0% | success 0 | submit 9 | winning_total 0
+  5EWiDcHJJngkLHD5tmwuQGKbCxDq3GS8Gy4C3kQ8rFVZ1ZjE | HF:seeeder456 | 0.0% | success 0 | submit 5 | winning_total 0
+  5HHEoq2eXPaGz94m9tut6RuwejP8uTW5mrys4MzcV55fnaUC | HF:coffiee | 0.0% | success 0 | submit 4 | winning_total 0
+  5GZdD7oYhhCM3zzbRizPLA7TNSzYy3Kx48xktwYUHxe1xhJh | HF:iris-999 | 0.0% | success 0 | submit 4 | winning_total 0
+  5GNY6doycaRuJqqeyC3zud6rA3xtogoeRr9LRu9nvfV9WhmN | HF:smjack13 | 0.0% | success 0 | submit 2 | winning_total 0
+  5CGFJ7B1U6aVjRV9bHBuZSvZDbwgb6FM51KxfdKnGrmuKDby | HF:neural-guru | 0.0% | success 0 | submit 2 | winning_total 0
+  5F1EGixUgaSTQcvGo6p4KeW2rQpW7SAbFsvjny9otdafBVex | HF:azvast | 0.0% | success 0 | submit 1 | winning_total 0
+  5CUjT9iX6FJwGSzt5znXpUkmjUa321W2Tm2A9GpD1hvzS6do | HF:icebitz | 0.0% | success 0 | submit 1 | winning_total 0
+  5EqFhcKx2kMNgBKs51Rpq4QmF4Gdqzc2pVqPX8VUqtH6zcX9 | HF:dreamtensor | 0.0% | success 0 | submit 1 | winning_total 0
+
+Monarch chain × coldkey (embedded reigns, ascending #):
+  reign 161 | bluecolor | 5Ek5KoE56Y5vj4gDMLARUS6UmKhPZBJBS7z2aBkQWZtr57gG | success_life 51 | winning_total 255
+  reign 162 | ClarenceDan | 5HBfvtZoZXr3FUQ8CehYDD7PP85ncDZi1pxVsaJtRydQXKBd | success_life 9 | winning_total 45
+  reign 163 | scoutminer | 5HBDijFDvkMEebhGssh1P3JR4UvPpCmFYhxqRBrydmdr32Tc | success_life 7 | winning_total 35
+  reign 164 | ClarenceDan | 5HBfvtZoZXr3FUQ8CehYDD7PP85ncDZi1pxVsaJtRydQXKBd | success_life 9 | winning_total 45
+  reign 165 | ClarenceDan | 5HBfvtZoZXr3FUQ8CehYDD7PP85ncDZi1pxVsaJtRydQXKBd | success_life 9 | winning_total 45
+
+Subnet / chain / stats:
+  updated_at: 2026-05-15T18:48:24.009356+00:00
+  chain.name: Teutonic-LXXX
+  chain.seed_repo: unconst/Teutonic-LXXX-mock-king
+  market.sn3_alpha_per_block: 0.43842840629397417
+  market.sn3_alpha_per_block_gross: 1.0
+  market.sn3_alpha_price_tao: 0.0295233997478185
+  market.sn3_alpha_price_usd: 8.528794760488585
+  market.sn3_miner_share: 0.43842840629397417
+  market.sn3_reg_burn_tao: 0.054301498
+  market.tao_change_24h: -5.53355637
+  market.tao_price_usd: 288.8825417580434
+  stats.accepted: 164
+  stats.failed: 123
+  stats.queued: 608
+  stats.rejected: 227
+
+Estimated emissions while king (reign hours × USD/h from king_chain, else mean top-5 rate)
+  Mean top-5 USD/h snapshot: $224.36 (α/h 26.3057, τ/h 0.7766)
+  5HBfvtZoZXr3FUQ8CehYDD7PP85ncDZi1pxVsaJtRydQXKBd | ClarenceDan | reigns=3 h=8.50 | USD $1,907.05 | α 223.60 | τ 6.6015
+  5HBDijFDvkMEebhGssh1P3JR4UvPpCmFYhxqRBrydmdr32Tc | scoutminer | reigns=1 h=4.07 | USD $913.22 | α 107.07 | τ 3.1612
+  5Ek5KoE56Y5vj4gDMLARUS6UmKhPZBJBS7z2aBkQWZtr57gG | bluecolor | reigns=1 h=1.94 | USD $434.37 | α 50.93 | τ 1.5036
+
+By Hugging Face namespace (same reign estimates):
+  ClarenceDan: $1,907.05 USD, h=8.50
+  scoutminer: $913.22 USD, h=4.07
+  bluecolor: $434.37 USD, h=1.94
+
+Successful challenges (accepted) by coldkey:
+  5Ek5KoE56Y5vj4gDMLARUS6UmKhPZBJBS7z2aBkQWZtr57gG: 51 wins
+  5GCDP2RuZ4EMkUWc3edjun5aqXsRMkR7bRTZcpodK3MKc3x8: 16 wins
+  5DDCmgAVk4TPniemf1kMPZYpAiBHn4u8qWZtMFByJZcW8MTH: 15 wins
+  5DRTZ8BrKv2EEPdR9oCVeM1PG8S3YcH3JVQ4yr8vXFqmPJs7: 15 wins
+  5HBfvtZoZXr3FUQ8CehYDD7PP85ncDZi1pxVsaJtRydQXKBd: 9 wins
+  5FUV4M16JQVvCDQJEoMUrxtxXUbACCJ7qqovHWeg8S8371ok: 9 wins
+  5HBDijFDvkMEebhGssh1P3JR4UvPpCmFYhxqRBrydmdr32Tc: 7 wins
+  5E56H7hmh9y48bNkYG2obqX6Z2GK3t8dRi4RdHPUV6oGHuFU: 7 wins
+  5CDD5HDJrvdLqnLPjjXzht7n3HR4Gt9s9a7sWVD3Kk8uT3VJ: 7 wins
+  5Ev4MnNCg1CmVcJEQZkE5HYGFUUYtFU8pGDCbzZDjvVF794L: 6 wins
+  5ENj1hmrEbNDmaLkRkXaq3kyWC3MWXMnonXfLJhtgDFgvu1L: 6 wins
+  5E9VngtwXc9DQbtdUnGEeyWtWxjeaF5N1mxZQqL5pJLcnMxz: 6 wins
+  5GnciuezsyHS4rT3uECyX3FDRX6QsHRFoNvbG9knfVzxXV7r: 2 wins
+  5ERrUmKWwofPJCPZkYRcEe9sTJGGRNBtLP2S3ConzgcwCKzp: 2 wins
+  5G947jwuAFdafDjVYA3ykki3SPZdyvSEbRQhZ79BwCPKUc3G: 2 wins
+  5DaAv7Uja9b6LVhPLCfyKLuXL7GKLjZAgEmqLDLzu3EicZeE: 1 wins
+  5F7AEyu5nq2XdmeUZgUEf92mYweYBcciZnXrEfeA8R7NZgQE: 1 wins
+  5HgMbEEfAybjMFLn1d1qu4Z9eCGXftQAfxNPxMavxVxc6Lzz: 1 wins
+  5GWYvS9Pmh2kr84ZdGRx7sN32xKaULEetMBPHuk4fyUV4LVq: 1 wins
+  5GCPdbk3a4T6K1A9UBmDoEu18n9hoUie7E5penBJnpr9AcRK: 1 wins

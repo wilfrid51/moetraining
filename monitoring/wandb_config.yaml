@@ -1,0 +1,65 @@
+# ─────────────────────────────────────────────────────────────
+# W&B configuration for Teutonic-MoE-82B training runs
+# ─────────────────────────────────────────────────────────────
+
+wandb:
+  project: "teutonic-moe-82b"
+  entity: null                    # set to your W&B team name
+  tags:
+    - "qwen3-moe"
+    - "82b"
+    - "continued-pretraining"
+    - "culturax"
+    - "b200"
+
+# Metrics to track and alert on
+alerts:
+  loss_spike_threshold: 0.3       # alert if loss jumps > 0.3 in 10 steps
+  grad_norm_threshold: 10.0       # alert if grad_norm > 10
+  aux_loss_threshold: 0.05        # alert if aux_loss > 0.05 (routing collapse)
+
+# What to log every step
+log_config:
+  # Core metrics
+  - train/loss                    # LM cross-entropy loss
+  - train/aux_loss                # MoE load balancing loss
+  - train/z_loss                  # Router z-loss
+  - train/grad_norm               # Gradient norm (watch for spikes)
+  - train/lr                      # Learning rate (verify warmup shape)
+  - train/tokens_per_sec          # Throughput
+
+  # MoE health metrics (log every 100 steps — more expensive)
+  - moe/expert_load_std           # Std dev of expert load (lower = more balanced)
+  - moe/router_entropy            # Entropy of routing distribution
+  - moe/top1_expert_fraction      # Fraction of tokens going to most-used expert
+
+  # System metrics
+  - system/gpu_memory_gb
+  - system/gpu_utilization_pct
+
+# Checkpoint artifacts
+artifacts:
+  save_checkpoints: true
+  checkpoint_artifact_name: "teutonic-moe-82b-ckpt"
+  save_every_n_steps: 2000        # upload to W&B every 2000 steps
+
+# Dashboard panels to create
+panels:
+  - name: "Loss Curves"
+    metrics: ["train/loss"]
+    smoothing: 0.9
+
+  - name: "MoE Health"
+    metrics:
+      - "moe/expert_load_std"
+      - "moe/router_entropy"
+      - "train/aux_loss"
+
+  - name: "Training Stability"
+    metrics:
+      - "train/grad_norm"
+      - "train/z_loss"
+      - "train/lr"
+
+  - name: "Throughput"
+    metrics: ["train/tokens_per_sec"]
